@@ -2,6 +2,9 @@
 
 Simple Paper/Spigot economy provider backed by MySQL.
 
+## Optional Helper Plugin
+https://github.com/Brookylala/ozEconomyCommands - Gives you basic admin commands and player commands + baltop
+
 ## What this plugin provides
 
 - Automatic user creation on player join
